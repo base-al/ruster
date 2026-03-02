@@ -1,0 +1,11 @@
+[package]
+name = "ruster_core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ruster_reactive = { workspace = true }
+ruster_widgets = { workspace = true }
+
+[dev-dependencies]
+ruster_macros = { workspace = true }

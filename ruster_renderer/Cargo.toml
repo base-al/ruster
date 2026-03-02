@@ -1,0 +1,16 @@
+[package]
+name = "ruster_renderer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ruster_core = { workspace = true }
+ruster_widgets = { workspace = true }
+ruster_layout = { workspace = true }
+vello = { workspace = true }
+winit = { workspace = true }
+wgpu = { workspace = true }
+kurbo = { workspace = true }
+peniko = { workspace = true }
+skrifa = "0.37"
+pollster = "0.4"

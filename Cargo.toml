@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "ruster_reactive",
+    "ruster_core",
+    "ruster_widgets",
+    "ruster_layout",
+    "ruster_renderer",
+    "ruster_macros",
+    "ruster",
+    "examples/counter",
+    "examples/todo",
+]
+
+[workspace.dependencies]
+ruster_reactive = { path = "ruster_reactive" }
+ruster_core = { path = "ruster_core" }
+ruster_widgets = { path = "ruster_widgets" }
+ruster_layout = { path = "ruster_layout" }
+ruster_renderer = { path = "ruster_renderer" }
+ruster_macros = { path = "ruster_macros" }
+ruster = { path = "ruster" }
+
+vello = "0.6"
+winit = "0.30"
+skrifa = "0.37"
+taffy = "0.8"
+kurbo = "0.13"
+peniko = "0.5"
+wgpu = "27"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+syn = { version = "2", features = ["full"] }
+quote = "1"
+proc-macro2 = "1"
